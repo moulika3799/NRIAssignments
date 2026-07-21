@@ -1,2 +1,2 @@
 Day-10
--this is demo of creating bramch and pushing the code in git repo
+-this is demo of creating branch and pushing the code in git repo
